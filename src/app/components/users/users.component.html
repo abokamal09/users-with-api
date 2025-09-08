@@ -1,0 +1,20 @@
+<div class="container mt-4">
+  <div class="row g-3">
+    @for (user of users; track user.id) {
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img [src]="user.avatar" class="card-img-top" alt="{{ user.name }}">
+        <div class="card-body">
+          <h5 class="card-title">{{ user.name }}</h5>
+          <p class="card-text">
+            <strong>Email:</strong> {{ user.email }}<br>
+            <strong>Phone:</strong> {{ user.phone }}<br>
+            <strong>City:</strong> {{ user.city }}<br>
+            <strong>Country:</strong> {{ user.country }}
+          </p>
+        </div>
+      </div>
+    </div>
+    }
+  </div>
+</div>
